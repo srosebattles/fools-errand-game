@@ -1,6 +1,6 @@
 {
   "name": "fools-errand-game",
-  "description": "A Fool's Errand, a silly medieval text adventure for Claude",
+  "description": "A Fool's Errand, a silly medieval text adventure game for Claude",
   "owner": {
     "name": "Sarah Rose Battles",
     "url": "https://github.com/srosebattles"
@@ -9,7 +9,7 @@
     {
       "name": "fools-errand",
       "source": "./",
-      "description": "A silly, light-hearted medieval text adventure starring you, a nearsighted wizard, and a goose named Gerald"
+      "description": "A silly, light-hearted medieval text adventure game starring you, a nearsighted wizard, and a goose named Gerald"
     }
   ]
 }
