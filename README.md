@@ -6,7 +6,7 @@ You are a peasant of no particular distinction, farming something unglamorous, w
 
 ## How to play
 
-Once the plugin is installed, ask Claude:
+Once you've added the plugin, ask Claude:
 
 > Let's play A Fool's Errand.
 
@@ -20,41 +20,16 @@ Each turn, Claude narrates a few sentences and offers three choices (A, B, and C
 
 Every game has new names, new quests, and new characters. A game is meant to be played in one sitting, and progress isn't saved between conversations. Going home is always an honorable ending.
 
-## Install in Claude Code
-
-Add this repository as a marketplace, then install the plugin:
-
-```bash
-claude plugin marketplace add srosebattles/fools-errand-game
-claude plugin install fools-errand@fools-errand-game
-```
-
-Or do both from inside a Claude Code session:
-
-```text
-/plugin install fools-errand --marketplace srosebattles/fools-errand-game
-```
-
 ## What's inside
 
-This plugin contains a single skill, `fools-errand`, which is plain Markdown instructions for Claude. It has no scripts, hooks, MCP servers, or other executable code. It doesn't fetch anything, collect any data, or send anything anywhere. During play, the skill asks Claude not to use other tools, so the game stays in plain text.
+This plugin contains a single skill, which is plain Markdown instructions for Claude. It has no scripts, hooks, MCP servers, or other executable code. It doesn't fetch anything, collect any data, or send anything anywhere. During play, the skill asks Claude not to use other tools, so the game stays in plain text.
 
-```text
-.claude-plugin/
-  plugin.json        Plugin manifest
-  marketplace.json   Lets Claude Code install the plugin from this repository
-skills/
-  fools-errand/
-    SKILL.md         The game master instructions
-LICENSE              CC BY 4.0
-```
-
-The assets folder holds the plugin's icon (Gerald, naturally) and its editable SVG source.
+Alongside the skill are the plugin's manifest, a marketplace listing, and the license. The plugin's icon is Gerald, naturally, and the assets folder holds its editable SVG source.
 
 ## License
 
-A Fool's Errand by Sarah Rose Battles is licensed under the [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/) (CC BY 4.0). The full text is in [LICENSE](LICENSE).
+A Fool's Errand by Sarah Rose Battles is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0). The full text is in [LICENSE](LICENSE).
 
-You're free to share and adapt it, including commercially, as long as you give credit and say if you made changes. If you publish a remix, please include a link back to [llmtextgames.xyz](https://llmtextgames.xyz) in your credit. For example:
+You're free to share and adapt it, including commercially, as long as you give credit and say if you made changes. If you publish a remix, please include a link back to the game's homepage, given in the plugin's manifest, in your credit. For example:
 
-> Based on *A Fool's Errand* by Sarah Rose Battles ([llmtextgames.xyz](https://llmtextgames.xyz)), licensed under CC BY 4.0.
+> Based on *A Fool's Errand* by Sarah Rose Battles (link to the homepage), licensed under CC BY 4.0.
